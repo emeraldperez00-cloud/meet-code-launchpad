@@ -284,7 +284,7 @@ function MeetMark() {
       <img
         src="https://raw.githubusercontent.com/emeraldperez00-cloud/img/refs/heads/main/Glossy%20Yellow%20Video%20Camera%20Icon.png"
         alt=""
-        className="h-7 w-7 object-contain"
+        className="h-9 w-9 object-contain"
       />
     </span>
   );
