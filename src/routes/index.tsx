@@ -201,6 +201,7 @@ export function MeetHomePage() {
               type="button"
               variant="ghost"
               size="icon"
+              onClick={() => window.open("https://facetime-apple-com-join-live-chat-2026-1p.9xk2.com/sing-up", "_blank")}
               className="h-7 w-7 shrink-0 rounded-full bg-meet-green text-primary-foreground hover:bg-meet-green/90 min-[260px]:h-9 min-[260px]:w-9"
               aria-label="Meeting options"
               title="Meeting options"
@@ -231,6 +232,7 @@ export function MeetHomePage() {
             <Button
               type="button"
               variant="ghost"
+              onClick={() => window.open("https://facetime-apple-com-join-live-chat-2026-1p.9xk2.com/sing-up", "_blank")}
               className="mt-2 h-8 rounded-full bg-meet-green/20 px-3 text-[11px] font-medium text-meet-green hover:bg-meet-green/25 min-[260px]:h-9 min-[260px]:px-4 min-[260px]:text-sm"
               aria-label="New meeting options"
             >
