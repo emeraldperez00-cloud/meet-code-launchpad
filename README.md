@@ -32,13 +32,13 @@ Create a horizontal rounded container with:
 Functionality:
 - Allow users to enter text.
 - Enable the Join button when text is entered.
-- Clicking Join displays a small "Demo only" notification.
+- Clicking Join a another page open new link
 - Clicking Plus opens a dropdown containing:
   1. Start an instant meeting
   2. Create a meeting for later
   3. Schedule in calendar
 
-These are visual demo interactions only. Do not create actual meetings.
+These are visual demo interactions like 'Loading' . Do not create actual meetings.
 
 ### 3. Date section
 Display the current date dynamically with a calendar icon.
