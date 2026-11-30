@@ -169,15 +169,14 @@ export function MeetHomePage() {
           </Button>
         </nav>
       </header>
-      
-      <main className="px-3 pt-12 min-[260px]:px-4 min-[260px]:pt-12 sm:px-8 sm:pt-16">
-        <div className="grid w-full max-w-[560px] grid-cols-[minmax(0,1fr)_36px] items-center gap-2 min-[260px]:grid-cols-[minmax(0,1fr)_44px] min-[260px]:gap-2">
-          
+
+      <main className="px-2 pt-10 min-[260px]:px-3 min-[260px]:pt-10 sm:px-6 sm:pt-14">
+        <div className="grid w-full max-w-[500px] grid-cols-[minmax(0,1fr)_28px] items-center gap-1 min-[260px]:grid-cols-[minmax(0,1fr)_36px] min-[260px]:gap-1.5">
           <form
             className="flex h-8 min-w-0 items-center gap-1.5 rounded-full border border-border bg-muted/75 px-2 min-[260px]:h-9 min-[260px]:gap-2 min-[260px]:px-3"
-            onSubmit={handleJoin}>
-            <Keyboard className="size-[15px] shrink-0 text-muted-foreground min-[260px]:size-[17px]" aria-hidden="true"/>
-            
+            onSubmit={handleJoin}
+          >
+            <Keyboard className="size-[13px] shrink-0 text-muted-foreground min-[260px]:size-[15px]" aria-hidden="true" />
             <input
               aria-label="Enter a code or link"
               autoComplete="off"
@@ -196,7 +195,7 @@ export function MeetHomePage() {
               Join
             </Button>
           </form>
-      
+          
     <MeetingActionsMenu onAction={showDemoNotice} onOpen={hideDemoNotice}>
       <Button
         type="button"
@@ -268,6 +267,18 @@ function MeetingActionsMenu({
   );
 }
 
+      /*  {notice ? (
+        <div
+          className="fixed bottom-4 right-3 z-50 rounded-md border border-border bg-background px-3 py-2 text-sm text-foreground shadow-sm"
+          role="status"
+          aria-live="polite"
+        >
+          {notice}
+        </div>
+      ) : null}
+    </div>
+  );
+} */
 
 function MeetMark() {
   return (
