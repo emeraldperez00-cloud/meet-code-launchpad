@@ -28,4 +28,15 @@ describe("Meet homepage", () => {
     expect(screen.getByRole("menuitem", { name: /Create a meeting for later/ })).toBeInTheDocument();
     expect(screen.getByRole("menuitem", { name: /Schedule in calendar/ })).toBeInTheDocument();
   });
+
+  it("opens the same meeting options from the New button", () => {
+    render(<MeetHomePage />);
+
+    fireEvent.keyDown(screen.getByRole("button", { name: "New meeting options" }), {
+      key: "Enter",
+    });
+
+    expect(screen.getAllByRole("menuitem")).toHaveLength(3);
+    expect(screen.getByRole("menuitem", { name: /Start an instant meeting/ })).toBeInTheDocument();
+  });
 });

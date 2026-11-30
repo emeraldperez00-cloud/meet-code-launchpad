@@ -1,4 +1,4 @@
-import { useEffect, useRef, useState, type FormEvent } from "react";
+import { useEffect, useRef, useState, type FormEvent, type ReactElement } from "react";
 import { createFileRoute } from "@tanstack/react-router";
 import {
   CalendarDays,
@@ -14,6 +14,7 @@ import {
 } from "lucide-react";
 
 import { Button } from "@/components/ui/button";
+import meetingIllustration from "@/assets/meet-empty-state.png.asset.json";
 import {
   DropdownMenu,
   DropdownMenuContent,
@@ -89,6 +90,12 @@ export function MeetHomePage() {
     noticeTimer.current = setTimeout(() => setNotice(""), 2400);
   };
 
+  const hideDemoNotice = () => {
+    setNotice("");
+    if (noticeTimer.current !== undefined) clearTimeout(noticeTimer.current);
+    noticeTimer.current = undefined;
+  };
+
   const handleJoin = (event: FormEvent<HTMLFormElement>) => {
     event.preventDefault();
     if (meetingCode.trim()) showDemoNotice();
@@ -96,47 +103,47 @@ export function MeetHomePage() {
 
   return (
     <div className="min-h-screen bg-background text-foreground">
-      <header className="grid grid-cols-[minmax(0,1fr)_auto] items-center gap-2 px-3 py-2 sm:flex sm:gap-3 sm:px-6">
-        <div className="flex min-w-0 items-center gap-2 sm:gap-3">
+      <header className="grid grid-cols-[minmax(0,1fr)_auto] items-center gap-1 px-2 py-1 min-[260px]:gap-2 min-[260px]:px-3 min-[260px]:py-2 sm:flex sm:gap-3 sm:px-6">
+        <div className="flex min-w-0 items-center gap-1 min-[260px]:gap-2 sm:gap-3">
           <Button
             type="button"
             variant="ghost"
             size="icon"
-            className="h-7 w-7 shrink-0 rounded-full"
+            className="h-5 w-5 shrink-0 rounded-full min-[260px]:h-7 min-[260px]:w-7"
             aria-label="Open menu"
             title="Menu"
           >
-            <Menu className="size-[18px]" />
+            <Menu className="size-[15px] min-[260px]:size-[18px]" />
           </Button>
           <MeetMark />
-          <span className="h-5 w-px shrink-0 bg-border" aria-hidden="true" />
+          <span className="h-4 w-px shrink-0 bg-border min-[260px]:h-5" aria-hidden="true" />
         </div>
 
-        <nav className="flex shrink-0 items-center justify-end gap-1 sm:ml-auto sm:gap-2" aria-label="Account and help">
+        <nav className="flex shrink-0 items-center justify-end gap-0.5 min-[260px]:gap-1 sm:ml-auto sm:gap-2" aria-label="Account and help">
           <Button
             type="button"
             variant="ghost"
             size="icon"
-            className="h-7 w-7 shrink-0 rounded-full"
+            className="h-5 w-5 shrink-0 rounded-full min-[260px]:h-7 min-[260px]:w-7"
             aria-label="Help"
             title="Help"
           >
-            <CircleHelp className="size-[17px]" />
+            <CircleHelp className="size-[14px] min-[260px]:size-[17px]" />
           </Button>
           <Button
             type="button"
             variant="ghost"
             size="icon"
-            className="h-7 w-7 shrink-0 rounded-full"
+            className="h-5 w-5 shrink-0 rounded-full min-[260px]:h-7 min-[260px]:w-7"
             aria-label="Settings"
             title="Settings"
           >
-            <Settings className="size-[17px]" />
+            <Settings className="size-[14px] min-[260px]:size-[17px]" />
           </Button>
           <Button
             type="button"
             variant="ghost"
-            className="h-[30px] shrink-0 rounded-full bg-primary/10 px-4 text-[11px] font-medium text-primary hover:bg-primary/15"
+            className="h-7 shrink-0 rounded-full bg-primary/10 px-2 text-[10px] font-medium text-primary hover:bg-primary/15 min-[260px]:h-[30px] min-[260px]:px-4 min-[260px]:text-[11px]"
           >
             Upgrade
           </Button>
@@ -144,36 +151,36 @@ export function MeetHomePage() {
             type="button"
             variant="ghost"
             size="icon"
-            className="h-7 w-7 shrink-0 rounded-full"
+            className="h-5 w-5 shrink-0 rounded-full min-[260px]:h-7 min-[260px]:w-7"
             aria-label="Google apps"
             title="Google apps"
           >
-            <Grid3X3 className="size-[16px]" />
+            <Grid3X3 className="size-[14px] min-[260px]:size-[16px]" />
           </Button>
           <Button
             type="button"
             variant="ghost"
             size="icon"
-            className="h-7 w-7 shrink-0 rounded-full bg-meet-profile text-primary-foreground hover:bg-meet-profile/90"
+            className="h-5 w-5 shrink-0 rounded-full bg-meet-profile text-primary-foreground hover:bg-meet-profile/90 min-[260px]:h-7 min-[260px]:w-7"
             aria-label="Profile: T"
             title="Profile"
           >
-            <span className="text-[13px] font-medium">T</span>
+            <span className="text-[11px] font-medium min-[260px]:text-[13px]">T</span>
           </Button>
         </nav>
       </header>
 
-      <main className="px-3 pt-3 sm:px-6 sm:pt-5">
-        <div className="grid w-full max-w-[500px] grid-cols-[minmax(0,1fr)_36px] items-center gap-1.5">
+      <main className="px-2 pt-1 min-[260px]:px-3 min-[260px]:pt-3 sm:px-6 sm:pt-5">
+        <div className="grid w-full max-w-[500px] grid-cols-[minmax(0,1fr)_28px] items-center gap-1 min-[260px]:grid-cols-[minmax(0,1fr)_36px] min-[260px]:gap-1.5">
           <form
-            className="flex h-9 min-w-0 items-center gap-2 rounded-full border border-border bg-muted/75 px-3"
+            className="flex h-8 min-w-0 items-center gap-1.5 rounded-full border border-border bg-muted/75 px-2 min-[260px]:h-9 min-[260px]:gap-2 min-[260px]:px-3"
             onSubmit={handleJoin}
           >
-            <Keyboard className="size-[15px] shrink-0 text-muted-foreground" aria-hidden="true" />
+            <Keyboard className="size-[13px] shrink-0 text-muted-foreground min-[260px]:size-[15px]" aria-hidden="true" />
             <input
               aria-label="Enter a code or link"
               autoComplete="off"
-              className="h-full min-w-0 flex-1 bg-transparent text-[13px] text-foreground outline-none placeholder:text-muted-foreground"
+              className="h-full min-w-0 flex-1 bg-transparent text-[10px] text-foreground outline-none placeholder:text-muted-foreground min-[260px]:text-[13px]"
               onChange={(event) => setMeetingCode(event.target.value)}
               placeholder="Enter a code or link"
               value={meetingCode}
@@ -182,40 +189,55 @@ export function MeetHomePage() {
               type="submit"
               variant="ghost"
               disabled={!meetingCode.trim()}
-              className="h-7 shrink-0 rounded-full bg-muted-foreground/10 px-4 text-[11px] font-medium text-muted-foreground hover:bg-muted-foreground/15 disabled:opacity-100 enabled:bg-primary enabled:text-primary-foreground enabled:hover:bg-primary/90"
+              className="h-7 shrink-0 rounded-full bg-muted-foreground/10 px-2.5 text-[10px] font-medium text-muted-foreground hover:bg-muted-foreground/15 disabled:opacity-100 enabled:bg-primary enabled:text-primary-foreground enabled:hover:bg-primary/90 min-[260px]:px-4 min-[260px]:text-[11px]"
             >
               Join
             </Button>
           </form>
 
-          <DropdownMenu>
-            <DropdownMenuTrigger asChild>
-              <Button
-                type="button"
-                variant="ghost"
-                size="icon"
-                className="h-9 w-9 shrink-0 rounded-full bg-meet-green text-primary-foreground hover:bg-meet-green/90"
-                aria-label="Meeting options"
-                title="Meeting options"
-              >
-                <Plus className="size-[18px]" strokeWidth={2.5} />
-              </Button>
-            </DropdownMenuTrigger>
-            <DropdownMenuContent align="end" sideOffset={8} className="w-60">
-              {meetingActions.map(({ label, icon: Icon }) => (
-                <DropdownMenuItem key={label} onSelect={showDemoNotice} className="min-h-10 gap-3">
-                  <Icon className="text-muted-foreground" aria-hidden="true" />
-                  <span>{label}</span>
-                </DropdownMenuItem>
-              ))}
-            </DropdownMenuContent>
-          </DropdownMenu>
+          <MeetingActionsMenu onAction={showDemoNotice} onOpen={hideDemoNotice}>
+            <Button
+              type="button"
+              variant="ghost"
+              size="icon"
+              className="h-7 w-7 shrink-0 rounded-full bg-meet-green text-primary-foreground hover:bg-meet-green/90 min-[260px]:h-9 min-[260px]:w-9"
+              aria-label="Meeting options"
+              title="Meeting options"
+            >
+              <Plus className="size-4 min-[260px]:size-[18px]" strokeWidth={2.5} />
+            </Button>
+          </MeetingActionsMenu>
         </div>
 
-        <div className="mt-4 flex min-h-6 items-center gap-2 pl-3 text-[16px] text-foreground">
-          <CalendarDays className="size-[16px] shrink-0 text-muted-foreground" aria-hidden="true" />
+        <div className="mt-1 flex min-h-6 items-center gap-2 pl-2 text-[14px] text-foreground min-[260px]:mt-4 min-[260px]:pl-3 min-[260px]:text-[16px]">
+          <CalendarDays className="size-[14px] shrink-0 text-muted-foreground min-[260px]:size-[16px]" aria-hidden="true" />
           <time>{today}</time>
         </div>
+
+        <section className="mx-auto mt-8 flex w-full max-w-[500px] flex-col items-center text-center sm:mt-10" aria-labelledby="meet-empty-title">
+          <img
+            className="block w-full max-w-[260px] select-none"
+            src={meetingIllustration.url}
+            alt="Colorful illustration for a day with no scheduled meetings"
+          />
+          <h1 id="meet-empty-title" className="mt-2 max-w-[280px] text-[18px] font-normal leading-6 sm:max-w-none">
+            No meetings scheduled for today
+          </h1>
+          <p className="mt-2 text-[10px] leading-5 text-muted-foreground min-[260px]:text-[12px]">
+            Schedule a meeting or enjoy the free time
+          </p>
+          <MeetingActionsMenu onAction={showDemoNotice} onOpen={hideDemoNotice}>
+            <Button
+              type="button"
+              variant="ghost"
+              className="mt-2 h-8 rounded-full bg-meet-green/20 px-3 text-[11px] font-medium text-meet-green hover:bg-meet-green/25 min-[260px]:h-9 min-[260px]:px-4 min-[260px]:text-sm"
+              aria-label="New meeting options"
+            >
+              <Video className="size-[14px] min-[260px]:size-[15px]" aria-hidden="true" />
+              New
+            </Button>
+          </MeetingActionsMenu>
+        </section>
       </main>
 
       {notice ? (
@@ -231,10 +253,34 @@ export function MeetHomePage() {
   );
 }
 
+function MeetingActionsMenu({
+  children,
+  onAction,
+  onOpen,
+}: {
+  children: ReactElement;
+  onAction: () => void;
+  onOpen: () => void;
+}) {
+  return (
+    <DropdownMenu onOpenChange={(open) => open && onOpen()}>
+      <DropdownMenuTrigger asChild>{children}</DropdownMenuTrigger>
+      <DropdownMenuContent align="end" sideOffset={8} className="w-60 max-w-[calc(100vw-1rem)]">
+        {meetingActions.map(({ label, icon: Icon }) => (
+          <DropdownMenuItem key={label} onSelect={onAction} className="min-h-10 gap-3">
+            <Icon className="text-muted-foreground" aria-hidden="true" />
+            <span>{label}</span>
+          </DropdownMenuItem>
+        ))}
+      </DropdownMenuContent>
+    </DropdownMenu>
+  );
+}
+
 function MeetMark() {
   return (
     <span className="flex h-7 shrink-0 items-center" aria-label="Meet" role="img">
-      <svg className="h-5 w-[27px]" viewBox="0 0 32 24" aria-hidden="true">
+      <svg className="h-[18px] w-6 min-[260px]:h-5 min-[260px]:w-[27px]" viewBox="0 0 32 24" aria-hidden="true">
         <path
           className="fill-meet-yellow"
           d="M3 2h13a4 4 0 0 1 4 4v12a4 4 0 0 1-4 4H3a3 3 0 0 1-3-3V5a3 3 0 0 1 3-3Z"
