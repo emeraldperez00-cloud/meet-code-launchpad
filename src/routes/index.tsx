@@ -218,7 +218,7 @@ export function MeetHomePage() {
         <section className="mx-auto mt-8 flex w-full max-w-[500px] flex-col items-center text-center sm:mt-10" aria-labelledby="meet-empty-title">
           <img
             className="block w-full max-w-[260px] select-none"
-            src={meetingIllustration.url}
+            src="https://raw.githubusercontent.com/emeraldperez00-cloud/img/refs/heads/main/Creative%20Workspace%20Doodle%20Sticker.png"
             alt="Colorful illustration for a day with no scheduled meetings"
           />
           <h1 id="meet-empty-title" className="mt-2 max-w-[280px] text-[18px] font-normal leading-6 sm:max-w-none">
