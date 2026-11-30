@@ -231,10 +231,10 @@ export function MeetHomePage() {
             <Button
               type="button"
               variant="ghost"
-              className="mt-2 h-8 rounded-full bg-meet-green/20 px-3 text-[11px] font-medium text-meet-green hover:bg-meet-green/25 min-[260px]:h-9 min-[260px]:px-4 min-[260px]:text-sm"
+              className="mt-2 h-8 rounded-full !bg-[#C4EED0] px-3 text-[11px] font-medium !text-[#0F5223] hover:!bg-[#B2E4C1] min-[260px]:h-9 min-[260px]:px-4 min-[260px]:text-sm"
               aria-label="New meeting options"
-            >
-              <Video className="size-[14px] min-[260px]:size-[15px]" aria-hidden="true" />
+              >
+            <Video className="size-[14px] min-[260px]:size-[15px]" aria-hidden="true" />
               New
             </Button>
           </MeetingActionsMenu>
