@@ -98,7 +98,7 @@
   --input: oklch(0.88 0.006 255);
   --ring: oklch(0.66 0.11 258);
   --meet-blue: oklch(0.56 0.2 258);
-  --meet-green: oklch(0.68 0.17 151);
+  --meet-green: #B2D6E2;
   --meet-profile: oklch(0.65 0.15 318);
   --meet-yellow: oklch(0.82 0.18 92);
   --chart-1: oklch(0.646 0.222 41.116);
