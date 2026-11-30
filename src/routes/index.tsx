@@ -170,7 +170,7 @@ export function MeetHomePage() {
         </nav>
       </header>
 
-      <main className="px-2 pt-1 min-[260px]:px-3 min-[260px]:pt-3 sm:px-6 sm:pt-5">
+      <main className="px-2 pt-8 min-[260px]:px-3 min-[260px]:pt-8 sm:px-6 sm:pt-10">
         <div className="grid w-full max-w-[500px] grid-cols-[minmax(0,1fr)_28px] items-center gap-1 min-[260px]:grid-cols-[minmax(0,1fr)_36px] min-[260px]:gap-1.5">
           <form
             className="flex h-8 min-w-0 items-center gap-1.5 rounded-full border border-border bg-muted/75 px-2 min-[260px]:h-9 min-[260px]:gap-2 min-[260px]:px-3"
