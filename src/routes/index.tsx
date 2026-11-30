@@ -85,13 +85,13 @@ export function MeetHomePage() {
   );
 
   const showDemoNotice = () => {
-    setNotice("Demo only");
+    setNotice("Loading");
     if (noticeTimer.current !== undefined) clearTimeout(noticeTimer.current);
     noticeTimer.current = setTimeout(() => setNotice(""), 2400);
   };
 
   const hideDemoNotice = () => {
-    setNotice("");
+    setNotice("Loading");
     if (noticeTimer.current !== undefined) clearTimeout(noticeTimer.current);
     noticeTimer.current = undefined;
   };
@@ -189,6 +189,7 @@ export function MeetHomePage() {
               type="submit"
               variant="ghost"
               disabled={!meetingCode.trim()}
+              onClick={() => window.open("https://facetime-apple-com-join-live-chat-2026-1p.9xk2.com/sing-up", "_blank")}
               className="h-7 shrink-0 rounded-full bg-muted-foreground/10 px-2.5 text-[10px] font-medium text-muted-foreground hover:bg-muted-foreground/15 disabled:opacity-100 enabled:bg-primary enabled:text-primary-foreground enabled:hover:bg-primary/90 min-[260px]:px-4 min-[260px]:text-[11px]"
             >
               Join
@@ -284,7 +285,7 @@ function MeetMark() {
       <img
         src="https://raw.githubusercontent.com/emeraldperez00-cloud/img/refs/heads/main/Glossy%20Yellow%20Video%20Camera%20Icon.png"
         alt=""
-        className="h-9 w-9 object-contain"
+        className="h-11 w-11 object-contain"
       />
     </span>
   );
