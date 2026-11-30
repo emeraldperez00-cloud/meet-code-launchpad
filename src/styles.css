@@ -159,6 +159,13 @@
   }
 }
 
+@layer utilities {
+  .bg-meet-green {
+    background-color: #C4EED0 !important;
+    color: #0F5223 !important;
+  }
+}
+
 @layer base {
   * {
     border-color: var(--color-border);
