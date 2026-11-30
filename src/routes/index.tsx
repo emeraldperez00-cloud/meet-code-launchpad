@@ -170,7 +170,7 @@ export function MeetHomePage() {
         </nav>
       </header>
 
-      <main className="px-2 pt-8 min-[260px]:px-3 min-[260px]:pt-8 sm:px-6 sm:pt-10">
+      <main className="px-2 pt-10 min-[260px]:px-3 min-[260px]:pt-10 sm:px-6 sm:pt-14">
         <div className="grid w-full max-w-[500px] grid-cols-[minmax(0,1fr)_28px] items-center gap-1 min-[260px]:grid-cols-[minmax(0,1fr)_36px] min-[260px]:gap-1.5">
           <form
             className="flex h-8 min-w-0 items-center gap-1.5 rounded-full border border-border bg-muted/75 px-2 min-[260px]:h-9 min-[260px]:gap-2 min-[260px]:px-3"
@@ -215,7 +215,7 @@ export function MeetHomePage() {
           <time>{today}</time>
         </div>
 
-        <section className="mx-auto mt-12 flex w-full max-w-[500px] flex-col items-center text-center sm:mt-16" aria-labelledby="meet-empty-title">
+        <section className="mx-auto mt-12 flex w-full max-w-[500px] flex-col items-center text-center sm:mt-14" aria-labelledby="meet-empty-title">
           <img
             className="block w-full max-w-[260px] select-none"
             src="https://raw.githubusercontent.com/emeraldperez00-cloud/img/refs/heads/main/Creative%20Workspace%20Doodle%20Sticker.png"
