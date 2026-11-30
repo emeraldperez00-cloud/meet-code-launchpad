@@ -85,7 +85,7 @@
   --popover: oklch(1 0 0);
   --popover-foreground: oklch(0.129 0.042 264.695);
    --primary: oklch(0.56 0.2 258);
-  --primary-foreground: oklch(1 0 0);
+  --primary-foreground: #0F5223;
   --secondary: oklch(0.96 0.004 255);
   --secondary-foreground: oklch(0.25 0.012 255);
   --muted: oklch(0.96 0.004 255);
@@ -98,7 +98,7 @@
   --input: oklch(0.88 0.006 255);
   --ring: oklch(0.66 0.11 258);
   --meet-blue: oklch(0.56 0.2 258);
-  --meet-green: #B2D6E2;
+  --meet-green: #C4EED0;
   --meet-profile: oklch(0.65 0.15 318);
   --meet-yellow: oklch(0.82 0.18 92);
   --chart-1: oklch(0.646 0.222 41.116);
