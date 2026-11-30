@@ -267,7 +267,7 @@ function MeetingActionsMenu({
   );
 }
 
-      /*  {notice ? (
+{notice ? (
         <div
           className="fixed bottom-4 right-3 z-50 rounded-md border border-border bg-background px-3 py-2 text-sm text-foreground shadow-sm"
           role="status"
@@ -278,7 +278,7 @@ function MeetingActionsMenu({
       ) : null}
     </div>
   );
-} */
+}
 
 function MeetMark() {
   return (
