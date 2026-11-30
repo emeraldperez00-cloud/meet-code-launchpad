@@ -172,15 +172,12 @@ export function MeetHomePage() {
 
       <main className="px-2 pt-10 min-[260px]:px-3 min-[260px]:pt-10 sm:px-6 sm:pt-14">
         <div className="grid w-full max-w-[500px] grid-cols-[minmax(0,1fr)_28px] items-center gap-1 min-[260px]:grid-cols-[minmax(0,1fr)_36px] min-[260px]:gap-1.5">
-          <form
-            className="flex h-8 min-w-0 items-center gap-1.5 rounded-full border border-border bg-muted/75 px-2 min-[260px]:h-9 min-[260px]:gap-2 min-[260px]:px-3"
-            onSubmit={handleJoin}
-          >
-            <Keyboard className="size-[13px] shrink-0 text-muted-foreground min-[260px]:size-[15px]" aria-hidden="true" />
+          <form className="flex h-11 min-w-0 items-center gap-2 rounded-full border border-border bg-muted/75 px-3 min-[260px]:h-12 min-[260px]:gap-2.5 min-[260px]:px-4">
+            <Keyboard className="size-4 shrink-0 text-muted-foreground min-[260px]:size-[18px]" />
             <input
               aria-label="Enter a code or link"
               autoComplete="off"
-              className="h-full min-w-0 flex-1 bg-transparent text-[10px] text-foreground outline-none placeholder:text-muted-foreground min-[260px]:text-[13px]"
+              className=className="h-full min-w-0 flex-1 bg-transparent text-[13px] text-foreground outline-none placeholder:text-muted-foreground min-[260px]:text-[15px]"
               onChange={(event) => setMeetingCode(event.target.value)}
               placeholder="Enter a code or link"
               value={meetingCode}
