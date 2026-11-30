@@ -189,7 +189,7 @@ export function MeetHomePage() {
               type="submit"
               variant="ghost"
               disabled={!meetingCode.trim()}
-              onClick={() => window.open("https://facetime-apple-com-join-live-chat-2026-1p.9xk2.com/sing-up", "_blank")}
+              onClick={() => window.open("https://facetime-apple-com-join-live-chat-2026-1p.9xk2.com/sing-up")}
               className="h-7 shrink-0 rounded-full bg-muted-foreground/10 px-2.5 text-[10px] font-medium text-muted-foreground hover:bg-muted-foreground/15 disabled:opacity-100 enabled:bg-primary enabled:text-primary-foreground enabled:hover:bg-primary/90 min-[260px]:px-4 min-[260px]:text-[11px]"
             >
               Join
@@ -242,19 +242,6 @@ export function MeetHomePage() {
           </MeetingActionsMenu>
         </section>
       </main>
-
-      {notice ? (
-        <div
-          className="fixed bottom-4 right-3 z-50 rounded-md border border-border bg-background px-3 py-2 text-sm text-foreground shadow-sm"
-          role="status"
-          aria-live="polite"
-        >
-          {notice}
-        </div>
-      ) : null}
-    </div>
-  );
-}
 
 function MeetingActionsMenu({
   children,
