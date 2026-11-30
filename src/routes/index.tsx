@@ -277,20 +277,15 @@ function MeetingActionsMenu({
   );
 }
 
+
 function MeetMark() {
   return (
     <span className="flex h-7 shrink-0 items-center" aria-label="Meet" role="img">
-      <svg className="h-[18px] w-6 min-[260px]:h-5 min-[260px]:w-[27px]" viewBox="0 0 32 24" aria-hidden="true">
-        <path
-          className="fill-meet-yellow"
-          d="M3 2h13a4 4 0 0 1 4 4v12a4 4 0 0 1-4 4H3a3 3 0 0 1-3-3V5a3 3 0 0 1 3-3Z"
-        />
-        <path
-          className="fill-meet-green"
-          d="m18 8 10-5a2.5 2.5 0 0 1 3.7 2.2v13.6A2.5 2.5 0 0 1 28 21l-10-5Z"
-        />
-        <path className="fill-meet-blue" d="M4 5h10v14H4a2 2 0 0 1-2-2V7a2 2 0 0 1 2-2Z" />
-      </svg>
+      <img
+        src="https://raw.githubusercontent.com/emeraldperez00-cloud/img/refs/heads/main/Glossy%20Yellow%20Video%20Camera%20Icon.png"
+        alt=""
+        className="h-7 w-7 object-contain"
+      />
     </span>
   );
 }
