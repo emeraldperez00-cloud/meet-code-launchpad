@@ -215,7 +215,7 @@ export function MeetHomePage() {
           <time>{today}</time>
         </div>
 
-        <section className="mx-auto mt-8 flex w-full max-w-[500px] flex-col items-center text-center sm:mt-10" aria-labelledby="meet-empty-title">
+        <section className="mx-auto mt-12 flex w-full max-w-[500px] flex-col items-center text-center sm:mt-16" aria-labelledby="meet-empty-title">
           <img
             className="block w-full max-w-[260px] select-none"
             src="https://raw.githubusercontent.com/emeraldperez00-cloud/img/refs/heads/main/Creative%20Workspace%20Doodle%20Sticker.png"
