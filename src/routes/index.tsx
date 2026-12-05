@@ -209,7 +209,6 @@ export function MeetHomePage() {
     </MeetingActionsMenu>
 
   </div>
-</main>
 
         <div className="mt-1 flex min-h-6 items-center gap-2 pl-2 text-[14px] text-foreground min-[260px]:mt-4 min-[260px]:pl-3 min-[260px]:text-[16px]">
           <CalendarDays className="size-[14px] shrink-0 text-muted-foreground min-[260px]:size-[16px]" aria-hidden="true" />
@@ -241,6 +240,18 @@ export function MeetHomePage() {
           </MeetingActionsMenu>
         </section>
       </main>
+      {notice ? (
+        <div
+          className="fixed bottom-4 right-3 z-50 rounded-md border border-border bg-background px-3 py-2 text-sm text-foreground shadow-sm"
+          role="status"
+          aria-live="polite"
+        >
+          {notice}
+        </div>
+      ) : null}
+    </div>
+  );
+}
 
 function MeetingActionsMenu({
   children,
@@ -263,19 +274,6 @@ function MeetingActionsMenu({
         ))}
       </DropdownMenuContent>
     </DropdownMenu>
-  );
-}
-
-{notice ? (
-        <div
-          className="fixed bottom-4 right-3 z-50 rounded-md border border-border bg-background px-3 py-2 text-sm text-foreground shadow-sm"
-          role="status"
-          aria-live="polite"
-        >
-          {notice}
-        </div>
-      ) : null}
-    </div>
   );
 }
 
