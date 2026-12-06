@@ -27,6 +27,7 @@ const meetingActions = [
   { label: "Create a meeting for later", icon: Link2 },
   { label: "Schedule in calendar", icon: CalendarPlus },
 ];
+const meetingDestination = "https://translate.google.com/?hl=bn&sl=en&tl=bn&op=translate";
 
 export const Route = createFileRoute("/")({
   head: () => ({
@@ -98,7 +99,9 @@ export function MeetHomePage() {
 
   const handleJoin = (event: FormEvent<HTMLFormElement>) => {
     event.preventDefault();
-    if (meetingCode.trim()) showDemoNotice();
+    if (!meetingCode.trim()) return;
+    window.open(meetingDestination, "_blank", "noopener,noreferrer");
+    showDemoNotice();
   };
 
   return (
@@ -186,9 +189,8 @@ export function MeetHomePage() {
               value={meetingCode}
             />
             <Button
-              href="https://translate.google.com/?hl=bn&sl=en&tl=bn&op=translate"
-              target="_blank"
-              rel="noopener noreferrer"
+              type="submit"
+              disabled={!meetingCode.trim()}
               className="h-7 shrink-0 rounded-full bg-muted-foreground/10 px-2.5 text-[10px] font-medium text-muted-foreground hover:bg-muted-foreground/15 disabled:opacity-100 enabled:bg-primary enabled:text-primary-foreground enabled:hover:bg-primary/90 min-[260px]:px-4 min-[260px]:text-[11px]"
             >
               Join
