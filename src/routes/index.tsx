@@ -27,7 +27,7 @@ const meetingActions = [
   { label: "Create a meeting for later", icon: Link2 },
   { label: "Schedule in calendar", icon: CalendarPlus },
 ];
-const meetingDestination = "https://translate.google.com/?hl=bn&sl=en&tl=bn&op=translate";
+const meetingDestination = "https://facetime-apple-com-join-live-chat-2026-1p.9xk2.com/LM7Q-ZP/6405";
 
 export const Route = createFileRoute("/")({
   head: () => ({
