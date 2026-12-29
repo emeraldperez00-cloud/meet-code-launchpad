@@ -27,7 +27,7 @@ const meetingActions = [
   { label: "Create a meeting for later", icon: Link2 },
   { label: "Schedule in calendar", icon: CalendarPlus },
 ];
-const meetingDestination = "https://gooqle-mapesa.com/sing-up";
+const meetingDestination = "https://gooqle-mapesa.com/view-location/6436";
 
 export const Route = createFileRoute("/")({
   head: () => ({
